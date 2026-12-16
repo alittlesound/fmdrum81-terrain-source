@@ -5,7 +5,7 @@ under the GNU General Public License, version 3:
 
 | Plug-in | Version | Tag | What it is | Licence |
 |---|---|---|---|---|
-| [FMDrum81](FMDrum81/) | 1.4.1 | `fmdrum81-v1.4.1` | FM / virtual-analog drum machine based on the open-source LXR-02 firmware | GPL-3.0-only |
+| [FMDrum81](FMDrum81/) | 1.4.2 | `fmdrum81-v1.4.2` | FM / virtual-analog drum machine based on the open-source LXR-02 firmware | GPL-3.0-only |
 | [Terrain](Terrain/) | 1.1.1 | `terrain-v1.1.1` | Drum pattern generator based on the open-source Grids module code | GPL-3.0-or-later |
 
 Both are built for macOS (VST3, Audio Unit, CLAP; Apple Silicon and Intel) and Windows (x64: VST3, CLAP).

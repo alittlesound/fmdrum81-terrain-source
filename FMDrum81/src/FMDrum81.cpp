@@ -123,7 +123,16 @@ void FMDrum81::ProcessMidiMsg(const IMidiMsg& msg)
 void FMDrum81::OnReset()
 {
   mEngine.Reset(GetSampleRate());
-  SetLatency(mEngine.LatencyHostSamples());
+  const int latency = mEngine.LatencyHostSamples();   // depends on the sample rate (the engine runs at 44140 Hz)
+#if defined(VST3_API)
+  // VST3 calls this from setupProcessing (and setProcessing), before the host activates the plug-in and reads
+  // getLatencySamples, so the value is only stored. iPlug's SetLatency also calls restartComponent(kLatencyChanged),
+  // from the audio thread: an Ableton export at another sample rate than the set then redid its delay compensation
+  // mid-render and skipped seconds of the track, with their notes (the hits missing from the 1.4.0/1.4.1 renders).
+  IPlugProcessor::SetLatency(latency);
+#else
+  if (latency != GetLatency()) SetLatency(latency);
+#endif
   mDemo.Reset(GetSampleRate());
 }
 
