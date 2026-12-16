@@ -1,0 +1,6 @@
+iPlug2/
+build/
+build-mac/
+build-win/
+__pycache__/
+.DS_Store

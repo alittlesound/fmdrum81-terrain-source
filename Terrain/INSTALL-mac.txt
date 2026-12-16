@@ -1,0 +1,26 @@
+Terrain for macOS - installing
+==============================
+
+1. Copy the plug-ins into your Plug-Ins folders (Finder > Go > Go to Folder... ~/Library/Audio/Plug-Ins):
+     Terrain.component  ->  ~/Library/Audio/Plug-Ins/Components   (Logic, GarageBand)
+     Terrain.vst3       ->  ~/Library/Audio/Plug-Ins/VST3         (Ableton Live, Bitwig, Reaper ...)
+     Terrain.clap       ->  ~/Library/Audio/Plug-Ins/CLAP         (Bitwig, Reaper ...)
+
+2. Rescan plug-ins in your DAW. In Logic: Settings > Plug-in Manager > Reset & Rescan Selection.
+
+Terrain is a MIDI effect that plays drum notes: kick, snare and hat (C1, D1 and F#1 on channel 10 to
+start with; change them under MIDI OUT to suit your drum instrument). With the DAW clock it plays
+while the transport runs, in time with the song; with the FREE clock it runs on its own.
+
+Logic: put Terrain in a software instrument track's MIDI FX slot (MIDI FX > Audio Units >
+alittlesound > Terrain), with a drum instrument (Drum Machine Designer, Drum Kit Designer, a sampler)
+in the track's Instrument slot, and press play. Terrain's notes go only to that track's instrument
+(and to any MIDI FX after it in the slots below). Notes you play on that track pass through, except
+on the Reset From channel, if you set one.
+
+Ableton Live (use the VST3: Live doesn't load Audio Unit MIDI effects, so the AU won't appear there):
+load Terrain (VST3) on a MIDI track; on the drum track set MIDI From > that track > Terrain. Only
+the tracks you route that way receive its notes.
+
+Terrain is free software under the GNU General Public License, version 3 or later (see LICENSE and
+NOTICE.md). Source: https://github.com/alittlesound/fmdrum81-terrain-source (folder Terrain)

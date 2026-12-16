@@ -1,0 +1,12 @@
+FMDrum81 for macOS - installing
+================================
+
+1. Copy the plug-ins into your Plug-Ins folders (Finder > Go > Go to Folder... ~/Library/Audio/Plug-Ins):
+     FMDrum81.component  ->  ~/Library/Audio/Plug-Ins/Components   (Logic, GarageBand, MPC software)
+     FMDrum81.vst3       ->  ~/Library/Audio/Plug-Ins/VST3         (Ableton Live, Bitwig, Reaper, MPC software ...)
+     FMDrum81.clap       ->  ~/Library/Audio/Plug-Ins/CLAP         (Bitwig, Reaper ...)
+
+2. Rescan plug-ins in your DAW. In Logic: Settings > Plug-in Manager > Reset & Rescan Selection.
+
+FMDrum81 is free software under the GNU GPL v3 (see LICENSE). Source:
+https://github.com/alittlesound/fmdrum81-terrain-source

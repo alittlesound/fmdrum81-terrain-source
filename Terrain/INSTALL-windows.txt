@@ -1,0 +1,29 @@
+Terrain for Windows (64-bit) - installing
+=========================================
+
+1. Unzip the download. If Windows shows the files as "blocked" (right-click the zip >
+   Properties > Unblock), tick Unblock and click OK before unzipping.
+
+2. Copy the plug-ins into the standard plug-in folders:
+     Terrain.vst3  ->  C:\Program Files\Common Files\VST3     (Ableton Live, Cubase, FL Studio, Reaper, Bitwig ...)
+     Terrain.clap  ->  C:\Program Files\Common Files\CLAP     (Bitwig, Reaper, FL Studio ...)
+   Terrain.vst3 is a folder: copy the whole folder. Create the CLAP folder if it does not exist.
+
+3. Rescan plug-ins in your DAW.
+
+The plug-ins are not code-signed yet. DAWs load unsigned plug-ins normally; nothing else needs
+to be changed.
+
+Terrain is a MIDI effect that plays drum notes: kick, snare and hat (C1, D1 and F#1 on channel 10 to
+start with; change them under MIDI OUT to suit your drum instrument). With the DAW clock it plays
+while the transport runs, in time with the song; with the FREE clock it runs on its own. Notes you
+play into it pass through, except on the Reset From channel, if you set one.
+
+Ableton Live: load Terrain (VST3) on a MIDI track; on the drum track set MIDI From > that track >
+Terrain, and press play. Only the tracks you route that way receive its notes.
+
+Bitwig, Reaper and other DAWs that host MIDI effects: put Terrain (VST3 or CLAP) before the drum
+instrument on the same track.
+
+Terrain is free software under the GNU General Public License, version 3 or later (see LICENSE and
+NOTICE.md). Source: https://github.com/alittlesound/fmdrum81-terrain-source (folder Terrain)
